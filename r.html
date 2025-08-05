@@ -1,0 +1,45 @@
+
+    <div class="container">
+        <h2>البرامج الحسابية</h2>
+        
+        <div class="calculator">
+            <h3>حساب حجم الأسطوانة</h3>
+            <label for="radius">نصف القطر:</label>
+            <input type="number" id="radius" placeholder="أدخل نصف القطر">
+            
+            <label for="height">الارتفاع:</label>
+            <input type="number" id="height" placeholder="أدخل الارتفاع">
+            
+            <button onclick="calculateCylinder()">احسب</button>
+            
+            <p id="cylinderResult"></p>
+        </div>
+        
+        <div class="calculator">
+            <h3>حساب مساحة الدائرة</h3>
+            <label for="circleRadius">نصف القطر:</label>
+            <input type="number" id="circleRadius" placeholder="أدخل نصف القطر">
+            
+            <button onclick="calculateCircle()">احسب</button>
+            
+            <p id="circleResult"></p>
+        </div>
+        
+        <div class="calculator">
+            <h3>حل معادلات الدرجة الثانية</h3>
+            <label for="a">معامل س² (أ):</label>
+            <input type="number" id="a" placeholder="أدخل قيمة أ">
+            
+            <label for="b">معامل س (ب):</label>
+            <input type="number" id="b" placeholder="أدخل قيمة ب">
+            
+            <label for="c">الحد الثابت (ج):</label>
+            <input type="number" id="c" placeholder="أدخل قيمة ج">
+            
+            <button onclick="solveQuadratic()">احسب</button>
+            
+            <p id="quadraticResult"></p>
+        </div>
+    </div>
+    
+    <script>
